@@ -214,7 +214,7 @@ function CorporatePage() {
             <div className="mt-10 space-y-4 text-sm">
               <div className="flex items-center gap-3"><Phone className="h-4 w-4 text-gold" /><a href="tel:+917204751900" className="hover:text-primary">+91 72047 51900</a></div>
               <div className="flex items-center gap-3"><Mail className="h-4 w-4 text-gold" /><a href="mailto:info@sastoursandtravels.com" className="hover:text-primary">info@sastoursandtravels.com</a></div>
-              <div className="flex items-center gap-3"><MapPin className="h-4 w-4 text-gold" /><span className="text-muted-foreground">Udupi, Karnataka, India</span></div>
+              <div className="flex items-start gap-3"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold" /><span className="text-muted-foreground">Office No. 9-83-G7, Ground Floor, City Point, Govt Junior College Road, Byndoor, Udupi district, Karnataka 576214</span></div>
             </div>
           </div>
 

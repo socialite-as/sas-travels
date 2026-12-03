@@ -108,13 +108,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             telephone: "+91 72047 51900",
             address: {
               "@type": "PostalAddress",
-              addressLocality: "Udupi",
+              streetAddress: "Office No. 9-83-G7, Ground Floor, City Point, Govt Junior College Road",
+              addressLocality: "Byndoor",
               addressRegion: "Karnataka",
-              postalCode: "576101",
+              postalCode: "576214",
               addressCountry: "IN",
             },
-            geo: { "@type": "GeoCoordinates", latitude: 13.3409, longitude: 74.7421 },
+            geo: { "@type": "GeoCoordinates", latitude: 13.8667, longitude: 74.6333 },
             areaServed: [
+              { "@type": "City", name: "Byndoor" },
               { "@type": "City", name: "Udupi" },
               { "@type": "City", name: "Mangaluru" },
               { "@type": "AdministrativeArea", name: "Udupi District" },

@@ -76,7 +76,7 @@ function ContactPage() {
             { icon: Phone, title: "Call", value: "+91 72047 51900" },
             { icon: Mail, title: "Email", value: "info@sastoursandtravels.com" },
             { icon: MessageCircle, title: "WhatsApp", value: "+91 72047 51900" },
-            { icon: MapPin, title: "Studio", value: "Udupi, Karnataka · India" },
+            { icon: MapPin, title: "Office", value: "Office No. 9-83-G7, Ground Floor, City Point, Govt Junior College Road, Byndoor, Udupi district, Karnataka 576214" },
           ].map(({ icon: Icon, title, value }) => (
             <div key={title} className="flex items-start gap-4 rounded-2xl border bg-card p-5">
               <div className="grid h-10 w-10 place-items-center rounded-full bg-gold/15 text-gold"><Icon className="h-4 w-4" /></div>
