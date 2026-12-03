@@ -34,6 +34,7 @@ import { Route as AuthenticatedAdminRouteImport } from './routes/_authenticated/
 import { Route as AuthenticatedDashboardRouteImport } from './routes/_authenticated/dashboard'
 import { Route as BlogCoastalKarnatakaTourGuideRouteImport } from './routes/blog/coastal-karnataka-tour-guide'
 import { Route as BlogNileCruiseComparisonRouteImport } from './routes/blog/nile-cruise-comparison'
+import { Route as BlogSouthCanaraTempleGuideRouteImport } from './routes/blog/south-canara-temple-guide'
 import { Route as BlogsSlugRouteImport } from './routes/blogs.$slug'
 import { Route as ToursFromMangaloreIndexRouteImport } from './routes/tours-from-mangalore.index'
 import { Route as ToursFromMangaloreTripSlugRouteImport } from './routes/tours-from-mangalore.$tripSlug'
@@ -171,6 +172,12 @@ const BlogNileCruiseComparisonRoute =
     path: '/blog/nile-cruise-comparison',
     getParentRoute: () => rootRouteImport,
   } as any)
+const BlogSouthCanaraTempleGuideRoute =
+  BlogSouthCanaraTempleGuideRouteImport.update({
+    id: '/blog/south-canara-temple-guide',
+    path: '/blog/south-canara-temple-guide',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const BlogsSlugRoute = BlogsSlugRouteImport.update({
   id: '/$slug',
   path: '/$slug',
@@ -246,6 +253,7 @@ export interface FileRoutesByFullPath {
   '/dashboard': typeof AuthenticatedDashboardRoute
   '/blog/coastal-karnataka-tour-guide': typeof BlogCoastalKarnatakaTourGuideRoute
   '/blog/nile-cruise-comparison': typeof BlogNileCruiseComparisonRoute
+  '/blog/south-canara-temple-guide': typeof BlogSouthCanaraTempleGuideRoute
   '/blogs/$slug': typeof BlogsSlugRoute
   '/tours-from-mangalore/$tripSlug': typeof ToursFromMangaloreTripSlugRoute
   '/tours/$tourId': typeof ToursTourIdRoute
@@ -279,6 +287,7 @@ export interface FileRoutesByTo {
   '/dashboard': typeof AuthenticatedDashboardRoute
   '/blog/coastal-karnataka-tour-guide': typeof BlogCoastalKarnatakaTourGuideRoute
   '/blog/nile-cruise-comparison': typeof BlogNileCruiseComparisonRoute
+  '/blog/south-canara-temple-guide': typeof BlogSouthCanaraTempleGuideRoute
   '/blogs/$slug': typeof BlogsSlugRoute
   '/tours-from-mangalore/$tripSlug': typeof ToursFromMangaloreTripSlugRoute
   '/tours/$tourId': typeof ToursTourIdRoute
@@ -316,6 +325,7 @@ export interface FileRoutesById {
   '/_authenticated/dashboard': typeof AuthenticatedDashboardRoute
   '/blog/coastal-karnataka-tour-guide': typeof BlogCoastalKarnatakaTourGuideRoute
   '/blog/nile-cruise-comparison': typeof BlogNileCruiseComparisonRoute
+  '/blog/south-canara-temple-guide': typeof BlogSouthCanaraTempleGuideRoute
   '/blogs/$slug': typeof BlogsSlugRoute
   '/tours-from-mangalore/$tripSlug': typeof ToursFromMangaloreTripSlugRoute
   '/tours/$tourId': typeof ToursTourIdRoute
@@ -353,6 +363,7 @@ export interface FileRouteTypes {
     | '/dashboard'
     | '/blog/coastal-karnataka-tour-guide'
     | '/blog/nile-cruise-comparison'
+    | '/blog/south-canara-temple-guide'
     | '/blogs/$slug'
     | '/tours-from-mangalore/$tripSlug'
     | '/tours/$tourId'
@@ -386,6 +397,7 @@ export interface FileRouteTypes {
     | '/dashboard'
     | '/blog/coastal-karnataka-tour-guide'
     | '/blog/nile-cruise-comparison'
+    | '/blog/south-canara-temple-guide'
     | '/blogs/$slug'
     | '/tours-from-mangalore/$tripSlug'
     | '/tours/$tourId'
@@ -422,6 +434,7 @@ export interface FileRouteTypes {
     | '/_authenticated/dashboard'
     | '/blog/coastal-karnataka-tour-guide'
     | '/blog/nile-cruise-comparison'
+    | '/blog/south-canara-temple-guide'
     | '/blogs/$slug'
     | '/tours-from-mangalore/$tripSlug'
     | '/tours/$tourId'
@@ -457,6 +470,7 @@ export interface RootRouteChildren {
   Char91DotwellKnownChar93OauthProtectedResourceRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   BlogCoastalKarnatakaTourGuideRoute: typeof BlogCoastalKarnatakaTourGuideRoute
   BlogNileCruiseComparisonRoute: typeof BlogNileCruiseComparisonRoute
+  BlogSouthCanaraTempleGuideRoute: typeof BlogSouthCanaraTempleGuideRoute
   ToursTourIdRoute: typeof ToursTourIdRoute
   DotlovableOauthConsentRoute: typeof DotlovableOauthConsentRoute
 }
@@ -638,6 +652,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogNileCruiseComparisonRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/south-canara-temple-guide': {
+      id: '/blog/south-canara-temple-guide'
+      path: '/blog/south-canara-temple-guide'
+      fullPath: '/blog/south-canara-temple-guide'
+      preLoaderRoute: typeof BlogSouthCanaraTempleGuideRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blogs/$slug': {
       id: '/blogs/$slug'
       path: '/$slug'
@@ -794,6 +815,7 @@ const rootRouteChildren: RootRouteChildren = {
     Char91DotwellKnownChar93OauthProtectedResourceRoute,
   BlogCoastalKarnatakaTourGuideRoute: BlogCoastalKarnatakaTourGuideRoute,
   BlogNileCruiseComparisonRoute: BlogNileCruiseComparisonRoute,
+  BlogSouthCanaraTempleGuideRoute: BlogSouthCanaraTempleGuideRoute,
   ToursTourIdRoute: ToursTourIdRoute,
   DotlovableOauthConsentRoute: DotlovableOauthConsentRoute,
 }

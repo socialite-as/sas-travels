@@ -9,11 +9,12 @@ import logo from "@/assets/sas-travels-logo.png";
 
 const nav = [
   { to: "/", label: "Home" },
+  { to: "/travel-agency-udupi", label: "Udupi" },
+  { to: "/tours-from-mangalore", label: "From Mangalore" },
   { to: "/egypt", label: "Egypt" },
   { to: "/domestic-tours", label: "Domestic" },
   { to: "/international-tours", label: "International" },
   { to: "/destinations", label: "Destinations" },
-  { to: "/gallery", label: "Gallery" },
   { to: "/blogs", label: "Journal" },
   { to: "/corporate", label: "Corporate" },
   { to: "/about", label: "About" },

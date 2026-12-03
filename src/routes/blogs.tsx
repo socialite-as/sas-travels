@@ -48,6 +48,18 @@ function Blogs() {
           </div>
         </Link>
         <Link
+          to="/blog/south-canara-temple-guide"
+          className="group overflow-hidden rounded-2xl border bg-card hover-lift md:col-span-3"
+        >
+          <div className="p-6 md:p-8">
+            <span className="text-xs font-medium uppercase tracking-[0.2em] text-gold">Temple guide</span>
+            <h3 className="mt-2 font-display text-2xl font-semibold leading-snug group-hover:text-primary md:text-3xl">
+              South Canara temple tour: Kateel, Dharmasthala, Kukke &amp; Kollur
+            </h3>
+            <p className="mt-2 text-sm text-muted-foreground">Route, timings and dress code for the region's great temples.</p>
+          </div>
+        </Link>
+        <Link
           to="/blog/nile-cruise-comparison"
           className="group relative overflow-hidden rounded-2xl border bg-card hover-lift md:col-span-2"
         >

@@ -173,7 +173,8 @@ function Home() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button asChild size="lg"><Link to="/domestic-tours">Explore India tours</Link></Button>
-              <Button asChild variant="outline" size="lg"><Link to="/custom-itinerary">Design your own</Link></Button>
+              <Button asChild variant="outline" size="lg"><Link to="/tours-from-mangalore">Tours from Mangalore</Link></Button>
+              <Button asChild variant="outline" size="lg"><Link to="/travel-agency-udupi">Travel agency in Udupi</Link></Button>
             </div>
           </div>
 
