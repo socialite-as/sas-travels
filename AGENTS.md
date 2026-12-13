@@ -10,3 +10,5 @@
 <!-- LOVABLE:END -->
 
 Keep Mangalore departure itineraries in a shared static catalog and render them through the nested detail route, so trip content and page rendering stay consistent.
+
+Keep destination-specific outbound package pages as leaf routes and link each from the international-tours hub and sitemap, so offers stay discoverable and their details remain consistent.
